@@ -1,0 +1,30 @@
+# Git
+.git
+.gitignore
+
+# Docker
+docker/
+
+# Logs
+writable/logs/
+*.log
+
+# Cache
+writable/cache/
+writable/debugbar/
+
+# Environment files
+.env
+env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp 
